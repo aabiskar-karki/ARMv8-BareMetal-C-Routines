@@ -10,7 +10,7 @@ int a, mask;
 
 int main()
 {
-    int aa, b, status;
+    int b, status;
     int result;
 
     printf("Value (in hex; 0x42) = ");
